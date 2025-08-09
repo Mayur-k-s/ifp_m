@@ -1,0 +1,21 @@
+name: retinaface
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip=24.2
+  - pip:
+      - numpy==1.26.4
+      - tensorflow-macos==2.14.0       # For Apple Silicon
+      # If Intel Mac, change to: tensorflow==2.14.0
+      - retina-face==0.0.17
+      - opencv-python==4.9.0.80
+      - matplotlib==3.8.2
+      - pandas==2.2.2
+      - scikit-learn==1.3.2
+      - bottleneck==1.3.7
+      - scipy==1.11.4
+      - pyarrow==14.0.2
+      - gdown==4.7.3
+      - tf-keras==2.15.0
